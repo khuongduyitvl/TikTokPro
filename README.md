@@ -6,7 +6,8 @@
 **TikTok Base Version:** 48.2.3  
 **Developer:** Khương Duy - khuongduyitvl  
 **Copyright:** © 2026 Khương Duy - khuongduyitvl  
-**Distribution:** Closed source · APK only
+**Distribution:** Closed source · APK only  
+**Supported architecture:** ARM64 (arm64-v8a)
 
 ## Giới thiệu / About
 
@@ -29,7 +30,7 @@ Feature behavior may vary by content type, device and Android version.
 
 ## Tải xuống / Download
 
-Bản x86_64 chưa được phát hành. / x86_64 is not available in this release.
+Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For 64-bit ARM Android devices supporting `arm64-v8a` only.
 
 | ABI | File | Size |
 | --- | --- | ---: |
@@ -40,7 +41,7 @@ Bản x86_64 chưa được phát hành. / x86_64 is not available in this relea
 
 ## Cài đặt / Installation
 
-1. Tải APK phù hợp ABI của thiết bị / Download the APK for your device ABI.
+1. Kiểm tra thiết bị hỗ trợ `arm64-v8a` và tải APK ARM64. / Verify `arm64-v8a` support and download the ARM64 APK.
 2. Cho phép cài từ nguồn đáng tin cậy / Allow installation from a trusted source.
 3. Cài APK và mở TikTok → Settings and privacy → TikTokPro.
 4. Chỉ cập nhật trực tiếp nếu package và chữ ký tương thích; sao lưu dữ liệu trước khi thay đổi bản cài.
