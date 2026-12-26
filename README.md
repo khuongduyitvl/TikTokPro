@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.32 |
+| Version | 1.0.33 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -61,16 +61,20 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 *Các tùy chọn mở rộng khả năng cá nhân hóa so với bố cục mặc định của TikTok. Mức hỗ trợ có thể khác nhau theo thiết bị, phiên bản Android, loại nội dung và điều kiện tài khoản. TikTokPro không cấp thêm quyền trên máy chủ TikTok.*
 
+## Buy me a coffee
+
+Ủng hộ tự nguyện qua mục Buy me a coffee trong cài đặt TikTokPro. Không yêu cầu donate để sử dụng ứng dụng.
+
 ## Tải xuống / Download
 
 Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For Android devices supporting `arm64-v8a` only.
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.32](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.32/TikTokPro-V1.0.32-arm64-v8a.apk) | arm64-v8a | 344.5 MiB |
+| [TikTokPro V1.0.33](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.33/TikTokPro-V1.0.33-arm64-v8a.apk) | arm64-v8a | 344.5 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- [SHA-256 checksums](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.32/SHA256SUMS.txt)
+- [SHA-256 checksums](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.33/SHA256SUMS.txt)
 
 ## Cài đặt / Installation
 
