@@ -61,10 +61,6 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 *Các tùy chọn mở rộng khả năng cá nhân hóa so với bố cục mặc định của TikTok. Mức hỗ trợ có thể khác nhau theo thiết bị, phiên bản Android, loại nội dung và điều kiện tài khoản. TikTokPro không cấp thêm quyền trên máy chủ TikTok.*
 
-## Buy me a coffee
-
-Ủng hộ tự nguyện qua mục Buy me a coffee trong cài đặt TikTokPro. Không yêu cầu donate để sử dụng ứng dụng.
-
 ## Tải xuống / Download
 
 Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For Android devices supporting `arm64-v8a` only.
@@ -92,7 +88,5 @@ Package: `com.ss.android.ugc.trill`
 TikTok, ByteDance và các thành phần gốc thuộc về chủ sở hữu tương ứng. TikTokPro là dự án độc lập, không liên kết hoặc được bảo trợ bởi TikTok/ByteDance.
 
 TikTok and its original assets belong to their respective rights holders. This project is not affiliated with or endorsed by TikTok or ByteDance.
-
-Chỉ phân phối APK thành phẩm và tài liệu giới thiệu. Không công khai mã nguồn ứng dụng, khóa ký hoặc công cụ build.
 
 Developer: [khuongduyitvl](https://github.com/khuongduyitvl)
