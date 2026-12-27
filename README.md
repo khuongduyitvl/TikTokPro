@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.33 |
+| Version | 1.0.34 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -67,16 +67,34 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.33](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.33/TikTokPro-V1.0.33-arm64-v8a.apk) | arm64-v8a | 344.5 MiB |
+| [TikTokPro V1.0.34](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.34/TikTokPro-V1.0.34-arm64-v8a.apk) | arm64-v8a | 344.6 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- [SHA-256 checksums](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.33/SHA256SUMS.txt)
+- SHA-256: `eb4a6a5b967ee888de9018f3b775a09d6a329e54cd014a41aa348ecb377fa2f0`
+
+<!-- tiktokpro-current-release:start -->
+## Latest release: 1.0.34
+
+[Download TikTokPro-V1.0.34-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.34/TikTokPro-V1.0.34-arm64-v8a.apk)
+
+SHA-256: `eb4a6a5b967ee888de9018f3b775a09d6a329e54cd014a41aa348ecb377fa2f0`
+
+## TikTokPro 1.0.34
+Based on the tested StoryFix R4. Experimental comment/sidebar Glass changes after R4 are excluded.
+
+- Story progress and author styling; long-press Home for TikTokPro Settings.
+- Top/Bottom tab customization; original Liquid Glass Studio and Apply, Gold glass effects.
+- ARM64-v8a; update in place with the original signing certificate.
+
+Independent customization; not affiliated with TikTok. Original app and third-party components remain subject to their respective rights and license terms. Distribute only where authorized.
+
+<!-- tiktokpro-current-release:end -->
 
 ## Cài đặt / Installation
 
 1. Kiểm tra thiết bị hỗ trợ `arm64-v8a` và tải APK từ GitHub Releases.
 2. Cho phép cài đặt từ nguồn đáng tin cậy.
-3. Cài APK và mở TikTok → Cài đặt và quyền riêng tư → TikTokPro.
+3. Cài APK và mở TikTok → Cài đặt và quyền riêng tư → TikTokPro, hoặc nhấn giữ Home.
 4. Chỉ cập nhật trực tiếp khi package và chữ ký tương thích. Sao lưu dữ liệu trước khi thay đổi bản cài.
 
 Package: `com.ss.android.ugc.trill`
