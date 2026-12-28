@@ -1,0 +1,46 @@
+name: Release check
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Verify APK and SHA-256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import os, re, json, subprocess
+          from pathlib import Path
+
+          readme = Path('README.md').read_text(encoding='utf-8')
+          match = re.search(r'\| Version \| (\d+\.\d+\.\d+) \|', readme)
+          assert match, 'Missing version in README'
+          version = match.group(1)
+          repo = os.environ['GITHUB_REPOSITORY']
+          apk = f'TikTokPro-V{version}-arm64-v8a.apk'
+          url = f'https://github.com/{repo}/releases/download/v{version}/{apk}'
+          assert url in readme, 'Incorrect APK link'
+          hashes = re.findall(r'SHA-256: `([a-fA-F0-9]{64})`', readme)
+          assert hashes and len(set(h.lower() for h in hashes)) == 1, 'Missing or inconsistent SHA-256'
+
+          release = json.loads(subprocess.check_output([
+              'gh', 'api', f'repos/{repo}/releases/tags/v{version}'
+          ], text=True))
+          asset = next((a for a in release['assets'] if a['name'] == apk), None)
+          assert asset and asset['state'] == 'uploaded', 'APK not found in release'
+          assert asset['browser_download_url'] == url, 'Download URL mismatch'
+          assert asset.get('digest', '').lower() == 'sha256:' + hashes[0].lower(), 'SHA-256 mismatch'
+          print(f'PASS: {apk} verified')
+          PY
