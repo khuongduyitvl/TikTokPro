@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.34 |
+| Version | 1.0.35 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -32,7 +32,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Hiển thị video và ảnh tràn viền (edge-to-edge), với tùy chọn thanh trạng thái và thanh điều hướng trong suốt.
 - Chế độ phủ kín màn hình theo tỷ lệ nội dung; có thể cắt một phần mép hình khi tỷ lệ không khớp.
 - Thanh tua video tùy chỉnh, hiển thị tiến trình và thời gian phát.
-- Thanh tiến trình Story tùy chỉnh phía trên nội dung.
+- Thanh tiến trình Story tùy chỉnh trong Friends và Story toàn màn hình, cải tiến bố cục.
 - Tùy chọn hiển thị toàn màn hình cho nội dung LIVE tương thích.
 
 ### 4. Cột tương tác & Clear Display / Sidebar & clean viewing
@@ -46,6 +46,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Bộ lọc nội dung và tác giả trong bảng tin; danh sách lọc tác giả cục bộ.
 - Tùy chỉnh thông tin bài đăng: thời gian đăng, mã vùng nguồn nếu có và tỷ lệ tương tác dựa trên số liệu hiện có.
 - Tùy chỉnh giao diện bình luận.
+- Tùy chọn tiếp tục phát video và âm thanh khi ghi âm bình luận; không chủ động giảm âm lượng.
 
 ### 6. Công cụ nội dung / Media utilities
 - Công cụ lưu nội dung được phép tải xuống.
@@ -67,26 +68,26 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.34](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.34/TikTokPro-V1.0.34-arm64-v8a.apk) | arm64-v8a | 344.6 MiB |
+| [TikTokPro V1.0.35](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.35/TikTokPro-V1.0.35-arm64-v8a.apk) | arm64-v8a | 344.6 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `eb4a6a5b967ee888de9018f3b775a09d6a329e54cd014a41aa348ecb377fa2f0`
+- SHA-256: `689ea40c1d742f84d845df3403f5a4f90f16f591e1dd99bb53da31ea25d1df54`
 
 <!-- tiktokpro-current-release:start -->
-## Latest release: 1.0.34
+## Latest release: 1.0.35
 
-[Download TikTokPro-V1.0.34-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.34/TikTokPro-V1.0.34-arm64-v8a.apk)
+[Download TikTokPro-V1.0.35-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.35/TikTokPro-V1.0.35-arm64-v8a.apk)
 
-SHA-256: `eb4a6a5b967ee888de9018f3b775a09d6a329e54cd014a41aa348ecb377fa2f0`
+SHA-256: `689ea40c1d742f84d845df3403f5a4f90f16f591e1dd99bb53da31ea25d1df54`
 
-## TikTokPro 1.0.34
-Based on the tested StoryFix R4. Experimental comment/sidebar Glass changes after R4 are excluded.
+## TikTokPro 1.0.35
+- Tiếp tục phát video và âm thanh khi ghi âm bình luận bằng công tắc tùy chọn. Không chủ động giảm âm lượng hay tắt tiếng. / Optional continued video and audio playback during voice comments.
+- Cải tiến hiển thị ảnh tràn màn hình, giữ tỷ lệ; ảnh có thể bị cắt mép. / Improved full-screen photo display.
+- Cải tiến bố cục thanh tiến trình Story trong Friends và Story toàn màn hình. / Story progress layout improvements.
+- Giữ Liquid Glass Studio, tùy chỉnh điều hướng và các tính năng hiện có. / Existing customization retained.
+- ARM64-v8a; cập nhật tại chỗ nếu chữ ký và package tương thích.
 
-- Story progress and author styling; long-press Home for TikTokPro Settings.
-- Top/Bottom tab customization; original Liquid Glass Studio and Apply, Gold glass effects.
-- ARM64-v8a; update in place with the original signing certificate.
-
-Independent customization; not affiliated with TikTok. Original app and third-party components remain subject to their respective rights and license terms. Distribute only where authorized.
+Âm thanh từ loa ngoài có thể lọt vào microphone. Mức hỗ trợ tùy thiết bị, phiên bản Android và loại nội dung. Independent project; not affiliated with TikTok/ByteDance. Original components remain subject to their respective rights and license terms.
 
 <!-- tiktokpro-current-release:end -->
 
