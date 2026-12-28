@@ -74,19 +74,19 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 | [TikTokPro V1.0.37](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk) | arm64-v8a | 344.9 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `7f908cd88508e4fb9d3eb4d0bc57167bacca57f56def5affa9886c3cee05e65d`
+- SHA-256: `f7651a41cb3cfc77e3e6ba41a26433744cbe6d20eff86417aa12106ed0018367`
 
 <!-- tiktokpro-current-release:start -->
 ## Latest release: 1.0.37
 
 [Download TikTokPro-V1.0.37-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk)
 
-SHA-256: `7f908cd88508e4fb9d3eb4d0bc57167bacca57f56def5affa9886c3cee05e65d`
+SHA-256: `f7651a41cb3cfc77e3e6ba41a26433744cbe6d20eff86417aa12106ed0018367`
 
 ## TikTokPro 1.0.37
 - Tô màu tên người bình luận theo UID, hỗ trợ sáng/tối. / Optional commenter name colors.
 - Tự kiểm tra GitHub khi mở ứng dụng; hiện hộp thoại nếu có bản mới. / Startup update notification.
-- Icon tròn Neon Liquid Glass mới, nền ngoài trong suốt. / New circular icon with transparent exterior.
+- Icon tròn Neon Liquid Glass: sửa cấu trúc launcher và mật độ theo Gold 5.20; nếu đã cài bản 1.0.37 cũ, hãy tải và cài lại APK. / Gold-based launcher resource fix; reinstall if using the earlier 1.0.37 APK.
 - Giữ ART Compatibility (vmSafeMode) từ bản Stability; có thể ảnh hưởng hiệu năng trên một số thiết bị. / ART compatibility retained.
 - Giữ các tùy chỉnh Liquid Glass, Story, ảnh và ghi âm bình luận hiện có. / Existing customization retained.
 - ARM64-v8a; cập nhật tại chỗ nếu chữ ký và package tương thích.
