@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.35 |
+| Version | 1.0.37 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -21,6 +21,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Tùy chỉnh giao diện sáng, tối, AMOLED (đen tuyệt đối) và đồng bộ theo giao diện TikTok.
 - Điều chỉnh phông chữ, kích thước và độ đậm của văn bản trên các giao diện được hỗ trợ.
 - Tùy chỉnh nền thanh điều hướng độc lập với biểu tượng và tiêu đề.
+- Icon tròn Neon Liquid Glass, nền ngoài trong suốt.
 
 ### 2. Tùy chỉnh thanh điều hướng / Navigation customization
 - **Top Bar:** tùy chọn ẩn hoặc hiện từng tab bảng tin và các nút được hỗ trợ như LIVE, Tìm kiếm.
@@ -46,6 +47,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Bộ lọc nội dung và tác giả trong bảng tin; danh sách lọc tác giả cục bộ.
 - Tùy chỉnh thông tin bài đăng: thời gian đăng, mã vùng nguồn nếu có và tỷ lệ tương tác dựa trên số liệu hiện có.
 - Tùy chỉnh giao diện bình luận.
+- Tô màu tên người bình luận theo UID, hỗ trợ giao diện sáng và tối.
 - Tùy chọn tiếp tục phát video và âm thanh khi ghi âm bình luận; không chủ động giảm âm lượng.
 
 ### 6. Công cụ nội dung / Media utilities
@@ -55,6 +57,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 ### 7. Quản lý cài đặt & bộ nhớ / Settings & storage
 - Menu TikTokPro tích hợp trong Cài đặt và quyền riêng tư.
+- Tự kiểm tra phiên bản GitHub khi mở ứng dụng và hiện hộp thoại nếu có bản cập nhật.
 - Sao lưu, khôi phục và đặt lại cấu hình tùy chỉnh.
 - Ghi nhớ vị trí cuộn khi điều hướng trong menu TikTokPro.
 - **Clear Cache Now:** dọn cache theo yêu cầu.
@@ -68,26 +71,27 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.35](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.35/TikTokPro-V1.0.35-arm64-v8a.apk) | arm64-v8a | 344.6 MiB |
+| [TikTokPro V1.0.37](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk) | arm64-v8a | 344.9 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `689ea40c1d742f84d845df3403f5a4f90f16f591e1dd99bb53da31ea25d1df54`
+- SHA-256: `7f908cd88508e4fb9d3eb4d0bc57167bacca57f56def5affa9886c3cee05e65d`
 
 <!-- tiktokpro-current-release:start -->
-## Latest release: 1.0.35
+## Latest release: 1.0.37
 
-[Download TikTokPro-V1.0.35-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.35/TikTokPro-V1.0.35-arm64-v8a.apk)
+[Download TikTokPro-V1.0.37-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk)
 
-SHA-256: `689ea40c1d742f84d845df3403f5a4f90f16f591e1dd99bb53da31ea25d1df54`
+SHA-256: `7f908cd88508e4fb9d3eb4d0bc57167bacca57f56def5affa9886c3cee05e65d`
 
-## TikTokPro 1.0.35
-- Tiếp tục phát video và âm thanh khi ghi âm bình luận bằng công tắc tùy chọn. Không chủ động giảm âm lượng hay tắt tiếng. / Optional continued video and audio playback during voice comments.
-- Cải tiến hiển thị ảnh tràn màn hình, giữ tỷ lệ; ảnh có thể bị cắt mép. / Improved full-screen photo display.
-- Cải tiến bố cục thanh tiến trình Story trong Friends và Story toàn màn hình. / Story progress layout improvements.
-- Giữ Liquid Glass Studio, tùy chỉnh điều hướng và các tính năng hiện có. / Existing customization retained.
+## TikTokPro 1.0.37
+- Tô màu tên người bình luận theo UID, hỗ trợ sáng/tối. / Optional commenter name colors.
+- Tự kiểm tra GitHub khi mở ứng dụng; hiện hộp thoại nếu có bản mới. / Startup update notification.
+- Icon tròn Neon Liquid Glass mới, nền ngoài trong suốt. / New circular icon with transparent exterior.
+- Giữ ART Compatibility (vmSafeMode) từ bản Stability; có thể ảnh hưởng hiệu năng trên một số thiết bị. / ART compatibility retained.
+- Giữ các tùy chỉnh Liquid Glass, Story, ảnh và ghi âm bình luận hiện có. / Existing customization retained.
 - ARM64-v8a; cập nhật tại chỗ nếu chữ ký và package tương thích.
 
-Âm thanh từ loa ngoài có thể lọt vào microphone. Mức hỗ trợ tùy thiết bị, phiên bản Android và loại nội dung. Independent project; not affiliated with TikTok/ByteDance. Original components remain subject to their respective rights and license terms.
+Mức hỗ trợ tùy thiết bị và phiên bản Android. Independent project; not affiliated with TikTok/ByteDance. Original components remain subject to their respective rights and license terms.
 
 <!-- tiktokpro-current-release:end -->
 
