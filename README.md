@@ -21,7 +21,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Tùy chỉnh giao diện sáng, tối, AMOLED (đen tuyệt đối) và đồng bộ theo giao diện TikTok.
 - Điều chỉnh phông chữ, kích thước và độ đậm của văn bản trên các giao diện được hỗ trợ.
 - Tùy chỉnh nền thanh điều hướng độc lập với biểu tượng và tiêu đề.
-- Icon tròn Neon Liquid Glass, nền ngoài trong suốt.
+- Icon vòng tròn Neon Liquid Glass, nền ảnh trong suốt.
 
 ### 2. Tùy chỉnh thanh điều hướng / Navigation customization
 - **Top Bar:** tùy chọn ẩn hoặc hiện từng tab bảng tin và các nút được hỗ trợ như LIVE, Tìm kiếm.
@@ -71,22 +71,22 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.37](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk) | arm64-v8a | 344.9 MiB |
+| [TikTokPro V1.0.37](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk) | arm64-v8a | 344.8 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `f7651a41cb3cfc77e3e6ba41a26433744cbe6d20eff86417aa12106ed0018367`
+- SHA-256: `ba85b1aaf6411b00e3146b55f08480cd1533d615be3d17055ced05a0d700f51d`
 
 <!-- tiktokpro-current-release:start -->
 ## Latest release: 1.0.37
 
 [Download TikTokPro-V1.0.37-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk)
 
-SHA-256: `f7651a41cb3cfc77e3e6ba41a26433744cbe6d20eff86417aa12106ed0018367`
+SHA-256: `ba85b1aaf6411b00e3146b55f08480cd1533d615be3d17055ced05a0d700f51d`
 
 ## TikTokPro 1.0.37
 - Tô màu tên người bình luận theo UID, hỗ trợ sáng/tối. / Optional commenter name colors.
 - Tự kiểm tra GitHub khi mở ứng dụng; hiện hộp thoại nếu có bản mới. / Startup update notification.
-- Icon tròn Neon Liquid Glass: sửa cấu trúc launcher và mật độ theo Gold 5.20; nếu đã cài bản 1.0.37 cũ, hãy tải và cài lại APK. / Gold-based launcher resource fix; reinstall if using the earlier 1.0.37 APK.
+- Icon vòng tròn Neon Liquid Glass, chỉ giữ viền và biểu tượng TikTok, nền ảnh trong suốt. / Transparent ring and note artwork.
 - Giữ ART Compatibility (vmSafeMode) từ bản Stability; có thể ảnh hưởng hiệu năng trên một số thiết bị. / ART compatibility retained.
 - Giữ các tùy chỉnh Liquid Glass, Story, ảnh và ghi âm bình luận hiện có. / Existing customization retained.
 - ARM64-v8a; cập nhật tại chỗ nếu chữ ký và package tương thích.
