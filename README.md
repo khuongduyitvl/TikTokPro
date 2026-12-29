@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.37 |
+| Version | 1.0.38 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -22,6 +22,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Điều chỉnh phông chữ, kích thước và độ đậm của văn bản trên các giao diện được hỗ trợ.
 - Tùy chỉnh nền thanh điều hướng độc lập với biểu tượng và tiêu đề.
 - Icon vòng tròn Neon Liquid Glass, nền ảnh trong suốt.
+- Icon Studio: sáu biểu tượng có thể đổi trực tiếp; độ trong suốt phụ thuộc launcher.
 
 ### 2. Tùy chỉnh thanh điều hướng / Navigation customization
 - **Top Bar:** tùy chọn ẩn hoặc hiện từng tab bảng tin và các nút được hỗ trợ như LIVE, Tìm kiếm.
@@ -71,22 +72,23 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.37](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk) | arm64-v8a | 344.8 MiB |
+| [TikTokPro V1.0.38](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.38/TikTokPro-V1.0.38-arm64-v8a.apk) | arm64-v8a | 345.3 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `ba85b1aaf6411b00e3146b55f08480cd1533d615be3d17055ced05a0d700f51d`
+- SHA-256: `acc6cad84ca59b4a6f96e08bab9b1bf7d948e7a82021168033fc363cdc3480ac`
 
 <!-- tiktokpro-current-release:start -->
-## Latest release: 1.0.37
+## Latest release: 1.0.38
 
-[Download TikTokPro-V1.0.37-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.37/TikTokPro-V1.0.37-arm64-v8a.apk)
+[Download TikTokPro-V1.0.38-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.38/TikTokPro-V1.0.38-arm64-v8a.apk)
 
-SHA-256: `ba85b1aaf6411b00e3146b55f08480cd1533d615be3d17055ced05a0d700f51d`
+SHA-256: `acc6cad84ca59b4a6f96e08bab9b1bf7d948e7a82021168033fc363cdc3480ac`
 
-## TikTokPro 1.0.37
+## TikTokPro 1.0.38
 - Tô màu tên người bình luận theo UID, hỗ trợ sáng/tối. / Optional commenter name colors.
 - Tự kiểm tra GitHub khi mở ứng dụng; hiện hộp thoại nếu có bản mới. / Startup update notification.
-- Icon vòng tròn Neon Liquid Glass, chỉ giữ viền và biểu tượng TikTok, nền ảnh trong suốt. / Transparent ring and note artwork.
+- Icon Studio: TikTok Default, Neon Liquid Glass, Neon Transparent, Pink Black, Pink Transparent, AMOLED Flat Transparent (mẫu phẳng cyan–hồng, không chữ). / Six selectable icons.
+- Các mẫu Transparent có nền ảnh RGBA trong suốt; launcher có thể tự bọc nền trắng/đen hoặc cần làm mới shortcut. / Transparency depends on the launcher.
 - Giữ ART Compatibility (vmSafeMode) từ bản Stability; có thể ảnh hưởng hiệu năng trên một số thiết bị. / ART compatibility retained.
 - Giữ các tùy chỉnh Liquid Glass, Story, ảnh và ghi âm bình luận hiện có. / Existing customization retained.
 - ARM64-v8a; cập nhật tại chỗ nếu chữ ký và package tương thích.
