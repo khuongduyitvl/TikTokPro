@@ -8,7 +8,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.38 |
+| Version | 1.0.39 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -46,6 +46,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 - Tùy chọn ẩn hoặc hiện dải Story trong tab Bạn bè.
 - Tùy chọn ẩn vòng Story và bong bóng suy nghĩ trên hồ sơ được hỗ trợ.
 - Bộ lọc nội dung và tác giả trong bảng tin; danh sách lọc tác giả cục bộ.
+- Force Region: chọn mã quốc gia trên request nội dung tương thích; không đổi SIM, múi giờ hoặc ngôn ngữ.
 - Tùy chỉnh thông tin bài đăng: thời gian đăng, mã vùng nguồn nếu có và tỷ lệ tương tác dựa trên số liệu hiện có.
 - Tùy chỉnh giao diện bình luận.
 - Tô màu tên người bình luận theo UID, hỗ trợ giao diện sáng và tối.
@@ -58,6 +59,8 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 ### 7. Quản lý cài đặt & bộ nhớ / Settings & storage
 - Menu TikTokPro tích hợp trong Cài đặt và quyền riêng tư.
+- Chẩn đoán kết thúc tiến trình trên Android 11+: lưu cục bộ, không tự gửi dữ liệu.
+- Menu TikTokPro được phân thành bảy nhóm tinh chỉnh, giữ các mục con.
 - Tự kiểm tra phiên bản GitHub khi mở ứng dụng và hiện hộp thoại nếu có bản cập nhật.
 - Sao lưu, khôi phục và đặt lại cấu hình tùy chỉnh.
 - Ghi nhớ vị trí cuộn khi điều hướng trong menu TikTokPro.
@@ -72,19 +75,23 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.38](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.38/TikTokPro-V1.0.38-arm64-v8a.apk) | arm64-v8a | 345.3 MiB |
+| [TikTokPro V1.0.39](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.39/TikTokPro-V1.0.39-arm64-v8a.apk) | arm64-v8a | 345.3 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
-- SHA-256: `acc6cad84ca59b4a6f96e08bab9b1bf7d948e7a82021168033fc363cdc3480ac`
+- SHA-256: `9c3352df6cce230412a18f9bfa889237c074712a7e3403ff1483679b3c7360da`
 
 <!-- tiktokpro-current-release:start -->
-## Latest release: 1.0.38
+## Latest release: 1.0.39
 
-[Download TikTokPro-V1.0.38-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.38/TikTokPro-V1.0.38-arm64-v8a.apk)
+[Download TikTokPro-V1.0.39-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.39/TikTokPro-V1.0.39-arm64-v8a.apk)
 
-SHA-256: `acc6cad84ca59b4a6f96e08bab9b1bf7d948e7a82021168033fc363cdc3480ac`
+SHA-256: `9c3352df6cce230412a18f9bfa889237c074712a7e3403ff1483679b3c7360da`
 
-## TikTokPro 1.0.38
+## TikTokPro 1.0.39
+- Menu mới: bảy nhóm tinh chỉnh, giữ các mục con hiện có. / Seven organized settings categories.
+- Mục ủng hộ sử dụng ngôn ngữ TikTok (Việt/Anh), chữ lớn và đậm. / Localized, more readable donation panel.
+- Force Region: chọn quốc gia cho request nội dung For You/LIVE tương thích; không đổi SIM, múi giờ hoặc tài khoản. Máy chủ có thể bỏ qua. / Scoped content region selection.
+- Chẩn đoán kết thúc tiến trình: Android 11+, lưu tối đa 12 bản ghi kỹ thuật trên thiết bị, không gửi mạng. / Local exit diagnostics only.
 - Tô màu tên người bình luận theo UID, hỗ trợ sáng/tối. / Optional commenter name colors.
 - Tự kiểm tra GitHub khi mở ứng dụng; hiện hộp thoại nếu có bản mới. / Startup update notification.
 - Icon Studio: TikTok Default, Neon Liquid Glass, Neon Transparent, Pink Black, Pink Transparent, AMOLED Flat Transparent (mẫu phẳng cyan–hồng, không chữ). / Six selectable icons.
