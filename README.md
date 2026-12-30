@@ -19,15 +19,15 @@ SHA-256: `8df12183e37fdb12dee7b18d0d0ed7c6a0c2c66af0ea1af397ebfae2418edfb0`
 
 ## Tiếng Việt
 
-TikTokPro là bản tùy biến TikTok dành cho Android, tập trung vào giao diện Gold và trải nghiệm xem LIVE tràn màn hình.
+TikTokPro là bản tùy biến TikTok dành cho Android, tập trung vào tùy chỉnh giao diện và trải nghiệm xem LIVE tràn màn hình.
 
 ### Điểm nổi bật
 
-- Giao diện Gold với hiệu ứng kính, làm mờ và khúc xạ; bảo toàn các tùy chọn Gold hiện có.
+- Giao diện tùy chỉnh với hiệu ứng kính, làm mờ và khúc xạ.
 - Xem LIVE tràn màn hình: video hiển thị phía sau các vùng thanh hệ thống, giữ nguyên tỷ lệ video.
 - Thanh trạng thái và vùng điều hướng trong suốt; xử lý các dải nền mờ trên và dưới trong phòng xem LIVE.
 - Thông tin chủ phòng và các điều khiển bình luận được bố trí riêng với khung video.
-- Giữ nguyên chức năng tạo phòng LIVE (HOST) và các tinh chỉnh đã có của bản Gold.
+- Giữ nguyên chức năng tạo phòng LIVE (HOST) và các tinh chỉnh hiện có của TikTokPro.
 
 ### Cài đặt và cập nhật
 
@@ -46,15 +46,15 @@ Kho GitHub này chỉ phân phối APK và tài liệu cần thiết; mã nguồ
 
 ## English
 
-TikTokPro is a customized Android version of TikTok focused on the Gold interface and a full-screen LIVE viewing experience.
+TikTokPro is a customized Android version of TikTok focused on interface customization and a full-screen LIVE viewing experience.
 
 ### Highlights
 
-- Gold interface with glass, blur and refraction effects; existing Gold settings are preserved.
+- Customizable interface with glass, blur and refraction effects.
 - Edge-to-edge LIVE viewing: video extends behind system bar areas while retaining its aspect ratio.
 - Transparent status and navigation areas, with the upper and lower shaded strips addressed in LIVE viewing rooms.
 - Host information and comment controls are positioned separately from the video frame.
-- Existing LIVE hosting (HOST) functionality and Gold customizations are retained.
+- Existing LIVE hosting (HOST) functionality and existing TikTokPro customizations are retained.
 
 ### Installation and updates
 
