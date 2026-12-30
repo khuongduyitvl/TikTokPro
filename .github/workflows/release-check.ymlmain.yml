@@ -1,5 +1,4 @@
 name: Release check
-
 on:
   push:
     branches: [main]
@@ -11,36 +10,65 @@ permissions:
 jobs:
   verify-release:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v6
-        with:
-          persist-credentials: false
-
+      - name: Checkout README
+        uses: actions/checkout@v4
       - name: Verify APK and SHA-256
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          python3 - <<'PY'
-          import os, re, json, subprocess
+          python3 - <<'PYVERIFY'
+          import hashlib, json, os, re, subprocess, tempfile
           from pathlib import Path
+          from urllib.parse import urlsplit
 
-          readme = Path('README.md').read_text(encoding='utf-8')
-          match = re.search(r'\| Version \| (\d+\.\d+\.\d+) \|', readme)
-          assert match, 'Missing version in README'
-          version = match.group(1)
+          def need(ok, message):
+              if not ok:
+                  raise SystemExit(message)
+
           repo = os.environ['GITHUB_REPOSITORY']
-          apk = f'TikTokPro-V{version}-arm64-v8a.apk'
-          url = f'https://github.com/{repo}/releases/download/v{version}/{apk}'
-          assert url in readme, 'Incorrect APK link'
-          hashes = re.findall(r'SHA-256: `([a-fA-F0-9]{64})`', readme)
-          assert hashes and len(set(h.lower() for h in hashes)) == 1, 'Missing or inconsistent SHA-256'
-
-          release = json.loads(subprocess.check_output([
-              'gh', 'api', f'repos/{repo}/releases/tags/v{version}'
-          ], text=True))
-          asset = next((a for a in release['assets'] if a['name'] == apk), None)
-          assert asset and asset['state'] == 'uploaded', 'APK not found in release'
-          assert asset['browser_download_url'] == url, 'Download URL mismatch'
-          assert asset.get('digest', '').lower() == 'sha256:' + hashes[0].lower(), 'SHA-256 mismatch'
-          print(f'PASS: {apk} verified')
-          PY
+          readme = Path('README.md').read_text(encoding='utf-8-sig')
+          begin = '<!-- TIKTOKPRO-LIVE-FINAL-BEGIN -->'
+          end = '<!-- TIKTOKPRO-LIVE-FINAL-END -->'
+          need(readme.count(begin) == readme.count(end) == 1, 'Missing or duplicate current release block')
+          a, b = readme.index(begin), readme.index(end)
+          need(a < b, 'Invalid release block order')
+          current = readme[a + len(begin):b]
+          hashes = re.findall(r'(?im)^\s*SHA-256:\s*`([a-f0-9]{64})`\s*$', current)
+          need(len(hashes) == 1, 'Expected one current release SHA-256')
+          expected = hashes[0].lower()
+          links = re.findall(r'\]\((https://github\.com/[^\s)]+\.apk)\)', current)
+          need(len(links) == 1, 'Expected one current APK download link')
+          url = links[0]
+          parsed = urlsplit(url)
+          prefix = '/' + repo + '/releases/download/'
+          need(parsed.netloc == 'github.com' and parsed.path.startswith(prefix) and not parsed.query and not parsed.fragment, 'APK link must belong to this repository')
+          parts = parsed.path[len(prefix):].split('/')
+          need(len(parts) == 2, 'Invalid release download URL')
+          tag, apk = parts
+          version = re.fullmatch(r'TikTokPro-V(\d+\.\d+\.\d+)-arm64-v8a\.apk', apk)
+          need(version is not None, 'Unexpected APK filename')
+          need(re.fullmatch(r'v' + re.escape(version.group(1)) + r'(?:-[A-Za-z0-9][A-Za-z0-9._-]*)?', tag) is not None, 'APK version/tag mismatch')
+          need(re.search(r'\bTikTokPro\s+' + re.escape(version.group(1)) + r'(?![\d.])', current) is not None, 'README version/APK mismatch')
+          def api(path):
+              return json.loads(subprocess.check_output(['gh', 'api', path], text=True))
+          release = api(f'repos/{repo}/releases/latest')
+          need(release['tag_name'] == tag and not release['draft'] and not release['prerelease'], 'README is not pointing to the latest public release')
+          assets = [asset for asset in release['assets'] if asset['name'] == apk]
+          need(len(assets) == 1, 'Expected one matching APK asset')
+          asset = assets[0]
+          need(asset['state'] == 'uploaded' and asset['size'] > 0, 'APK asset is not uploaded')
+          need(asset['browser_download_url'] == url, 'APK download URL mismatch')
+          # Verify the actual downloadable bytes, not merely a checksum in the README.
+          with tempfile.TemporaryDirectory() as tmp:
+              subprocess.run(['gh', 'release', 'download', tag, '--repo', repo, '--pattern', apk, '--dir', tmp], check=True)
+              p = Path(tmp) / apk
+              need(p.stat().st_size == asset['size'], 'APK download size mismatch')
+              with p.open('rb') as stream:
+                  actual = hashlib.file_digest(stream, 'sha256').hexdigest()
+          need(actual == expected, 'Downloaded APK SHA-256 mismatch')
+          if asset.get('digest'):
+              need(asset['digest'].lower() == 'sha256:' + actual, 'GitHub asset SHA-256 mismatch')
+          print(f'PASS: {tag} / {apk} / SHA-256 {actual}')
+          PYVERIFY

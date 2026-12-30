@@ -20,7 +20,7 @@ TikTokPro adds advanced interface, navigation, playback and content-management c
 
 | Thông tin / Details | |
 | --- | --- |
-| Version | 1.0.39 |
+| Version | 1.0.40 |
 | TikTok Base Version | 48.2.3 |
 | Architecture | ARM64 (`arm64-v8a`) |
 | Developer | Khương Duy - khuongduyitvl |
@@ -87,7 +87,7 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 
 | APK | Kiến trúc / ABI | Dung lượng / Size |
 | --- | --- | ---: |
-| [TikTokPro V1.0.39](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.39/TikTokPro-V1.0.39-arm64-v8a.apk) | arm64-v8a | 345.3 MiB |
+| [TikTokPro V1.0.39](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40-live-final/TikTokPro-V1.0.40-arm64-v8a.apk) | arm64-v8a | 345.3 MiB |
 
 - [GitHub Releases](https://github.com/khuongduyitvl/TikTokPro/releases)
 - SHA-256: `9c3352df6cce230412a18f9bfa889237c074712a7e3403ff1483679b3c7360da`
@@ -95,9 +95,9 @@ Chỉ dành cho thiết bị Android ARM 64-bit hỗ trợ `arm64-v8a`. / For An
 <!-- tiktokpro-current-release:start -->
 ## Latest release: 1.0.39
 
-[Download TikTokPro-V1.0.39-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.39/TikTokPro-V1.0.39-arm64-v8a.apk)
+[Download TikTokPro-V1.0.39-arm64-v8a.apk](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40-live-final/TikTokPro-V1.0.40-arm64-v8a.apk)
 
-SHA-256: `9c3352df6cce230412a18f9bfa889237c074712a7e3403ff1483679b3c7360da`
+SHA-256: `8df12183e37fdb12dee7b18d0d0ed7c6a0c2c66af0ea1af397ebfae2418edfb0`
 
 ## TikTokPro 1.0.39
 - Menu mới: bảy nhóm tinh chỉnh, giữ các mục con hiện có. / Seven organized settings categories.
