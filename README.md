@@ -3,21 +3,28 @@
 **Tiếng Việt · English** | [Tiếng Việt](#tiếng-việt) · [English](#english)
 
 <!-- TIKTOKPRO-LIVE-FINAL-BEGIN -->
-## Bản phát hành mới nhất / Latest release — TikTokPro 1.0.40 LIVE Final
+## Bản phát hành mới nhất / Latest release — TikTokPro 1.0.41
 
-**[Tải APK / Download APK (ARM64)](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40/TikTokPro-V1.0.40-arm64-v8a.apk)** · [Ghi chú phát hành / Release notes](https://github.com/khuongduyitvl/TikTokPro/releases/tag/v1.0.40)
+**[Tải APK / Download APK (ARM64)](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.41/TikTokPro-V1.0.41-arm64-v8a.apk)** · [Ghi chú phát hành / Release notes](https://github.com/khuongduyitvl/TikTokPro/releases/tag/v1.0.41)
 
-| Version | 1.0.40 |
+| Version | 1.0.41 |
 | --- | --- |
 | Nền tảng / Platform | Android |
 | Kiến trúc / Architecture | arm64-v8a |
-| Bản phát hành / Release tag | `v1.0.40` |
+| Bản phát hành / Release tag | `v1.0.41` |
 
-SHA-256: `8df12183e37fdb12dee7b18d0d0ed7c6a0c2c66af0ea1af397ebfae2418edfb0`
+SHA-256: `509c40c456f599e109fede903eaa1f1e5c07c31dda0f7a7d7ae75fa2fcf5622a`
 
 <!-- TIKTOKPRO-LIVE-FINAL-END -->
 
 ## Tiếng Việt
+
+<!-- TP41-VI-BEGIN -->
+- Sửa khung nhập tin nhắn riêng khi bật Edge to Edge Across the App.
+- Tùy chọn nhấn giữ Hồ sơ mở Lịch sử xem gốc với ảnh bìa video.
+- Hỗ trợ mở liên kết TikTok từ ứng dụng khác, mặc định bật; Android có thể yêu cầu bật mở liên kết được hỗ trợ.
+- Giữ nguyên LIVE tràn màn hình, Liquid Glass, cache và các tinh chỉnh hiện có.
+<!-- TP41-VI-END -->
 
 TikTokPro là bản tùy biến TikTok dành cho Android, tập trung vào tùy chỉnh giao diện và trải nghiệm xem LIVE tràn màn hình.
 
@@ -45,6 +52,13 @@ Kho GitHub này chỉ phân phối APK và tài liệu cần thiết; mã nguồ
 ---
 
 ## English
+
+<!-- TP41-EN-BEGIN -->
+- Fixed the private-message composer when Edge to Edge Across the App is enabled.
+- Optional Profile long press opens native Watch History with video thumbnails.
+- External TikTok link handling is enabled by default; Android may require enabling supported links.
+- Existing fullscreen LIVE, Liquid Glass, cache and customizations are retained.
+<!-- TP41-EN-END -->
 
 TikTokPro is a customized Android version of TikTok focused on interface customization and a full-screen LIVE viewing experience.
 
