@@ -5,13 +5,13 @@
 <!-- TIKTOKPRO-LIVE-FINAL-BEGIN -->
 ## Bản phát hành mới nhất / Latest release — TikTokPro 1.0.40 LIVE Final
 
-**[Tải APK / Download APK (ARM64)](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40-live-final/TikTokPro-V1.0.40-arm64-v8a.apk)** · [Ghi chú phát hành / Release notes](https://github.com/khuongduyitvl/TikTokPro/releases/tag/v1.0.40-live-final)
+**[Tải APK / Download APK (ARM64)](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40/TikTokPro-V1.0.40-arm64-v8a.apk)** · [Ghi chú phát hành / Release notes](https://github.com/khuongduyitvl/TikTokPro/releases/tag/v1.0.40)
 
 | Version | 1.0.40 |
 | --- | --- |
 | Nền tảng / Platform | Android |
 | Kiến trúc / Architecture | arm64-v8a |
-| Bản phát hành / Release tag | `v1.0.40-live-final` |
+| Bản phát hành / Release tag | `v1.0.40` |
 
 SHA-256: `8df12183e37fdb12dee7b18d0d0ed7c6a0c2c66af0ea1af397ebfae2418edfb0`
 

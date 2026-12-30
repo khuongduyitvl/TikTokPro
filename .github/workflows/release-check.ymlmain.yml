@@ -49,7 +49,7 @@ jobs:
           tag, apk = parts
           version = re.fullmatch(r'TikTokPro-V(\d+\.\d+\.\d+)-arm64-v8a\.apk', apk)
           need(version is not None, 'Unexpected APK filename')
-          need(re.fullmatch(r'v' + re.escape(version.group(1)) + r'(?:-[A-Za-z0-9][A-Za-z0-9._-]*)?', tag) is not None, 'APK version/tag mismatch')
+          need(tag == 'v' + version.group(1), 'Stable tag must be vX.Y.Z for in-app Auto Update')
           need(re.search(r'\bTikTokPro\s+' + re.escape(version.group(1)) + r'(?![\d.])', current) is not None, 'README version/APK mismatch')
           def api(path):
               return json.loads(subprocess.check_output(['gh', 'api', path], text=True))
