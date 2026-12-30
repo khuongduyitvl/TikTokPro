@@ -1,5 +1,17 @@
 # TikTokPro
 
+<!-- TIKTOKPRO-LIVE-FINAL-BEGIN -->
+## Bản phát hành mới nhất — TikTokPro 1.0.40 LIVE Final
+
+**[Tải APK ARM64](https://github.com/khuongduyitvl/TikTokPro/releases/download/v1.0.40-live-final/TikTokPro-V1.0.40-arm64-v8a.apk)** · [Ghi chú phát hành](https://github.com/khuongduyitvl/TikTokPro/releases/tag/v1.0.40-live-final)
+
+LIVE tràn màn hình, hai vùng mờ đã được xử lý; giữ Gold, cài đặt, HOST và vị trí điều khiển.
+
+SHA-256: `8df12183e37fdb12dee7b18d0d0ed7c6a0c2c66af0ea1af397ebfae2418edfb0`
+
+<!-- TIKTOKPRO-LIVE-FINAL-END -->
+
+
 **Advanced TikTok customization for Android**
 
 TikTokPro mở rộng khả năng cá nhân hóa của TikTok với các tùy chọn giao diện, điều hướng, trình phát và quản lý nội dung trong một menu cài đặt riêng. Người dùng có thể lựa chọn các tùy chỉnh phù hợp với nhu cầu thay vì sử dụng bố cục mặc định.
